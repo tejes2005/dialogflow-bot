@@ -1,0 +1,106 @@
+[
+  {
+    "id": "8f6d36e0-8346-4ce5-8798-14a5c47aeccd",
+    "data": [
+      {
+        "text": "Where is my order?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "0af7bb90-8842-47c0-a75f-913c03edb5f8",
+    "data": [
+      {
+        "text": "I want to track my order",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "77986ab8-5d5b-48e7-b043-b23c246f8a10",
+    "data": [
+      {
+        "text": "Can you tell me the delivery status?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "43aa7e8d-6f5b-4ffc-af13-723461552f52",
+    "data": [
+      {
+        "text": "What\u0027s the status of my order?",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "ef290dc8-b70b-4ae0-90fe-bc53e0eeab22",
+    "data": [
+      {
+        "text": "Track my purchase",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "65ba3d89-e0a8-4e79-a9bd-87870be6babb",
+    "data": [
+      {
+        "text": "track order",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "956a507c-e46d-4a5a-80a9-490ba0089fee",
+    "data": [
+      {
+        "text": "check the status of my order",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "35d23595-8a1a-4163-9892-93a0f4abe34b",
+    "data": [
+      {
+        "text": "track existing order",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

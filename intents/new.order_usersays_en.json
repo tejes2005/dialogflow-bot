@@ -1,0 +1,119 @@
+[
+  {
+    "id": "c9854039-4984-4863-97e1-9ead865cfa7b",
+    "data": [
+      {
+        "text": "Place an online food order",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "3af12857-1439-4745-9963-c34807cbeb92",
+    "data": [
+      {
+        "text": "fresh order",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "05724c76-f0fe-48e3-993b-f03198b947fc",
+    "data": [
+      {
+        "text": "Order something for me",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "4a627991-859c-46d3-aae0-680ff782917b",
+    "data": [
+      {
+        "text": "I\u0027d like to buy something\"",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "40779cde-1da8-427b-b6ab-ace11a7ce9b7",
+    "data": [
+      {
+        "text": "Start a new order",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "60a84aca-5dfc-4907-b959-ed561f728089",
+    "data": [
+      {
+        "text": "I want to order something",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "87b1ecc3-f49e-4987-ae46-43e65a6b9c0e",
+    "data": [
+      {
+        "text": "Initiate a new purchase",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "2a17d951-0647-442f-b7cd-d8d6a2ea9ea2",
+    "data": [
+      {
+        "text": "Place an order now",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "44e74976-5a36-4e97-bf84-f77d9ae2b750",
+    "data": [
+      {
+        "text": "new order",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

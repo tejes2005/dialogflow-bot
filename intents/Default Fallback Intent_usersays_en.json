@@ -1,0 +1,41 @@
+[
+  {
+    "id": "382087ef-df5b-45ed-bfbf-a408a6ed6574",
+    "data": [
+      {
+        "text": "Place an order now",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "02508fe4-134b-4f12-9800-f0e45d1603ed",
+    "data": [
+      {
+        "text": "Initiate a new purchase",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  },
+  {
+    "id": "40cb780a-f9b6-4d92-a5bc-b034502cabc3",
+    "data": [
+      {
+        "text": "Create a new order",
+        "userDefined": false
+      }
+    ],
+    "isTemplate": false,
+    "count": 0,
+    "lang": "en",
+    "updated": 0
+  }
+]

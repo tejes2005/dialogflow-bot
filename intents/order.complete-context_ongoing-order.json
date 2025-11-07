@@ -1,0 +1,47 @@
+{
+  "id": "84c0b1fd-7e8e-4b88-8801-d9400876ff27",
+  "name": "order.complete-context:ongoing-order",
+  "auto": true,
+  "contexts": [
+    "ongoing-order"
+  ],
+  "responses": [
+    {
+      "resetContexts": false,
+      "action": "",
+      "affectedContexts": [
+        {
+          "name": "ongoing-order",
+          "lifespan": 5
+        }
+      ],
+      "parameters": [],
+      "messages": [
+        {
+          "type": "0",
+          "title": "",
+          "textToSpeech": "",
+          "lang": "en",
+          "speech": [
+            "\"Got it! Your order has been placed.",
+            "\"Done! Your order is confirmed.",
+            "\"Thanks! Your order has been successfully placed.\"",
+            "\"Alright, I’ve placed your order. You’ll get an update shortly.\"",
+            "\"Perfect! I’ve placed your order — it’ll be ready soon.\""
+          ],
+          "condition": ""
+        }
+      ],
+      "speech": []
+    }
+  ],
+  "priority": 500000,
+  "webhookUsed": false,
+  "webhookForSlotFilling": false,
+  "fallbackIntent": false,
+  "events": [],
+  "conditionalResponses": [],
+  "condition": "",
+  "conditionalFollowupEvents": [],
+  "endInteraction": true
+}
